@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/udayk/OneDrive/Desktop/landing-page-with-vercel/app/page.jsx"],"sourcesContent":["import Header from \"@/components/header\"\nimport Hero from \"@/components/hero\"\nimport Features from \"@/components/features\"\nimport Highlights from \"@/components/highlights\"\nimport Pricing from \"@/components/pricing\"\nimport Contact from \"@/components/contact\"\nimport Footer from \"@/components/footer\"\n\nexport default function Home() {\n  return (\n    <main className=\"min-h-screen bg-background\">\n      <Header />\n      <Hero />\n      <Features />\n      <Highlights />\n      <Pricing />\n      <Contact />\n      <Footer />\n    </main>\n  )\n}\n"],"names":[],"mappings":";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAQe,SAAS;IACtB,qBACE,0SAAC;QAAK,WAAU;;0BACd,0SAAC;;;;;0BACD,0SAAC;;;;;0BACD,0SAAC;;;;;0BACD,0SAAC;;;;;0BACD,0SAAC;;;;;0BACD,0SAAC;;;;;0BACD,0SAAC;;;;;;;;;;;AAGP"}}]
+}
